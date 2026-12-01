@@ -9,14 +9,15 @@ In this exercise, I...
 Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Beginner to Power User**, for providing both the exercise and the knowledge needed to complete it.
 <br />
 
-## The Commands
+## Commands, Options, and Operators
 
 - `<` — 
 - `>` — 
 - `>>` — 
 - `&>` — 
 - `cat` — 
-- `sort` — 
+- `sort` —
+    - `-u` — 
 
 ## The Exercise
 
@@ -42,10 +43,10 @@ I first used `cat` to display the contents of `angela-survey.txt`, `nico-survey.
 
 **2. The `all-species.txt` file contains duplicate entries! Use a single command to sort the lines in alphabetical order, only sorting unique entries, and send the output to a new file called `sorted-animals.txt`**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/t9tfBFr.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I used `sort -u all-species.txt > sorted-animals.txt` to sort the contents of `all-species.txt` alphabetically while excluding duplicate entries. The `-u` option ensures that only unique entries are included in the sorted output, and the `>` redirection operator sends that output to a new file called `sorted-animals.txt`. I then used `cat sorted-animals.txt` to confirm that the entries were sorted alphabetically and that no duplicates remained.
 
 <br />
 <br />
