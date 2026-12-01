@@ -32,10 +32,10 @@ You are taking part in a wildlife survey in a remote portion of the Peruvian Ama
 
 **1. Create a new file called `all-species.txt` that contains the combined contents of `angela-survey.txt`, `nico-survey.txt`, and `juan-survey.txt`. Do this using a single command!**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/jd6jyTm.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I first used `cat` to display the contents of `angela-survey.txt`, `nico-survey.txt`, and `juan-survey.txt` individually so I would have a reference for comparison. I then used `cat angela-survey.txt nico-survey.txt juan-survey.txt > all-species.txt` to combine the contents of all three files and redirect the standard output into a new file called `all-species.txt`. Finally, I used `cat all-species.txt` to verify that the contents of all three original files were successfully included in the new file.
 
 <br />
 <br />
