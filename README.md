@@ -1,1 +1,82 @@
-# linux_redirection_exercise
+<p align="center">
+<img src="https://i.imgur.com/IaocaW1.png" height="40%" width="60%" alt="Linux"/>
+</p>
+
+# Linux Exercise: Redirection Exercise
+
+In this exercise, I...
+
+Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Beginner to Power User**, for providing both the exercise and the knowledge needed to complete it.
+<br />
+
+## The Commands
+
+- `<` — 
+- `>` — 
+- `>>` — 
+- `&>` — 
+- `cat` — 
+- `sort` — 
+
+## The Exercise
+
+1. Create a new file called `all-species.txt` that contains the combined contents of `angela-survey.txt`, `nico-survey.txt`, and `juan-survey.txt`. Do this using a single command!
+2. The `all-species.txt` file contains duplicate entries! Use a single command to sort the lines in alphabetical order, only sorting unique entries, and send the output to a new file called `sorted-animals.txt`
+3. Now, you go out for a nice morning stroll and stumble upon a large anaconda sunning itself on a log. You should add this observation to the list of species!
+    - a. Start by appending the current date to the end of the `sorted-animals.txt` file using a command (don't open the file manually!)
+    - b. Then append the text "Green Anaconda" to the end of `sorted-animals.txt`
+4. Run the non-existent command `ughhh` and redirect any error messages so that they are appended to the sorted-animals.txt file.
+
+## What I Did
+
+**1. Create a new file called `all-species.txt` that contains the combined contents of `angela-survey.txt`, `nico-survey.txt`, and `juan-survey.txt`. Do this using a single command!**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
+
+<br />
+<br />
+
+**2. The `all-species.txt` file contains duplicate entries! Use a single command to sort the lines in alphabetical order, only sorting unique entries, and send the output to a new file called `sorted-animals.txt`**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
+
+<br />
+<br />
+
+**3.a. Now, you go out for a nice morning stroll and stumble upon a large anaconda sunning itself on a log. You should add this observation to the list of species! Start by appending the current date to the end of the `sorted-animals.txt` file using a command (don't open the file manually!)**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
+
+<br />
+<br />
+
+**3.b. Then append the text "Green Anaconda" to the end of `sorted-animals.txt`**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
+
+<br />
+<br />
+
+**4. Run the non-existent command `ughhh` and redirect any error messages so that they are appended to the sorted-animals.txt file.**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
+
+<br />
+<br />
+
+✨ Lorem ipsum
