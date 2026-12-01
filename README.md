@@ -20,6 +20,7 @@ Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Begin
 
 ## The Exercise
 
+You are taking part in a wildlife survey in a remote portion of the Peruvian Amazon! This morning, three of your research assistants each went on transect walks where they recorded the individual species they observed. Your (simple) job is to combine their findings into a new file that contains all the species that were observed!
 1. Create a new file called `all-species.txt` that contains the combined contents of `angela-survey.txt`, `nico-survey.txt`, and `juan-survey.txt`. Do this using a single command!
 2. The `all-species.txt` file contains duplicate entries! Use a single command to sort the lines in alphabetical order, only sorting unique entries, and send the output to a new file called `sorted-animals.txt`
 3. Now, you go out for a nice morning stroll and stumble upon a large anaconda sunning itself on a log. You should add this observation to the list of species!
