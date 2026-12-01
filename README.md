@@ -72,7 +72,7 @@ I first used `date >> sorted-animals.txt` to append the current date and time to
 <img src="https://i.imgur.com/myObnPY.png" height="100%" width="100%"/>
 </p>
 
-I used `ughhh &>> sorted-animals.txt` to execute a nonexistent command and append its resulting error message to the end of the file. The `&>>` redirection operator appends both standard output (`stdout`) and standard error (`stderr`) without overwriting the existing contents. I then used `cat sorted-animals.txt` to confirm that the error message, `ughhh: command not found`, had been successfully appended to the file.
+I used `ughhh &>> sorted-animals.txt` to execute a nonexistent command and append its resulting error message to the end of the file. The `&>>` redirection operator appends both standard output (`stdout`) and standard error (`stderr`) without overwriting the existing contents. I then used `cat sorted-animals.txt` to confirm that the error message, `ughhh: command not found`, had been successfully appended to the file. Alternatively, I could have used `2>>` to append only standard error rather than both standard output and standard error.
 
 <br />
 <br />
