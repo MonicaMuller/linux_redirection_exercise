@@ -2,23 +2,30 @@
 <img src="https://i.imgur.com/IaocaW1.png" height="40%" width="60%" alt="Linux"/>
 </p>
 
-# Linux Exercise: Redirection Exercise
+# Linux Exercise: Redirection
 
-In this exercise, I...
+In this exercise, I used shell redirection operators to combine file contents, redirect sorted output, append text and command output to existing files, and capture error messages directly from the Linux terminal.
 
 Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Beginner to Power User**, for providing both the exercise and the knowledge needed to complete it.
 <br />
 
 ## Commands, Options, and Operators
 
-- `<` — 
-- `>` — 
-- `>>` — 
-- `&>>` — 
-- `cat` — 
-- `sort` —
-    - `-u` —
-- `echo` —
+### Commands & Options
+
+- `cat` — Displays or combines the contents of files.
+- `sort` — Sorts lines of text.
+  - `-u` — Sorts lines while excluding duplicate entries.
+- `echo` — Displays text passed to it as arguments.
+- `date` — Displays the current date and time.
+
+### Redirection Operators
+
+- `<` — Redirects standard input (stdin) from a file.
+- `>` — Redirects standard output (stdout) to a file, creating the file if it does not exist or overwriting its existing contents.
+- `>>` — Appends standard output (stdout) to a file without overwriting its existing contents.
+- `2>>` — Appends standard error (stderr) to a file without overwriting its existing contents.
+- `&>>` — Appends both standard output (stdout) and standard error (stderr) to a file without overwriting its existing contents.
 
 ## The Exercise
 
@@ -70,4 +77,4 @@ I used `ughhh &>> sorted-animals.txt` to execute a nonexistent command and appen
 <br />
 <br />
 
-✨ Lorem ipsum
+✨ After my last Linux exercise, which I found particularly challenging, this one was a nice change of pace! It was short, sweet, and fun to complete. I really enjoyed learning about redirection operators and discovering how they can be used alongside commands to accomplish even more directly from the Linux terminal.
