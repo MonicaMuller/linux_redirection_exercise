@@ -14,7 +14,7 @@ Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Begin
 - `<` — 
 - `>` — 
 - `>>` — 
-- `&>` — 
+- `&>>` — 
 - `cat` — 
 - `sort` —
     - `-u` —
@@ -26,7 +26,7 @@ You are taking part in a wildlife survey in a remote portion of the Peruvian Ama
 1. Create a new file called `all-species.txt` that contains the combined contents of `angela-survey.txt`, `nico-survey.txt`, and `juan-survey.txt`. Do this using a single command!
 2. The `all-species.txt` file contains duplicate entries! Use a single command to sort the lines in alphabetical order, only sorting unique entries, and send the output to a new file called `sorted-animals.txt`
 3. Now, you go out for a nice morning stroll and stumble upon a large anaconda sunning itself on a log. You should add this observation to the list of species! Start by appending the current date to the end of the `sorted-animals.txt` file using a command (don't open the file manually!). Then append the text "Green Anaconda" to the end of `sorted-animals.txt`
-4. Run the non-existent command `ughhh` and redirect any error messages so that they are appended to the sorted-animals.txt file.
+4. Run the non-existent command `ughhh` and redirect any error messages so that they are appended to the `sorted-animals.txt` file.
 
 ## What I Did
 
@@ -60,12 +60,12 @@ I first used `date >> sorted-animals.txt` to append the current date and time to
 <br />
 <br />
 
-**4. Run the non-existent command `ughhh` and redirect any error messages so that they are appended to the sorted-animals.txt file.**
+**4. Run the non-existent command `ughhh` and redirect any error messages so that they are appended to the `sorted-animals.txt` file.**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/myObnPY.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I used `ughhh &>> sorted-animals.txt` to execute a nonexistent command and append its resulting error message to the end of the file. The `&>>` redirection operator appends both standard output (`stdout`) and standard error (`stderr`) without overwriting the existing contents. I then used `cat sorted-animals.txt` to confirm that the error message, `ughhh: command not found`, had been successfully appended to the file.
 
 <br />
 <br />
